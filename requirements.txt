@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pytube
+moviepy
+openai-whisper
+transformers
+torch
+pymongo
+python-dotenv
+

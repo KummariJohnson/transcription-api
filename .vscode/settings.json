@@ -1,0 +1,12 @@
+{
+  "python.defaultInterpreterPath": "/home/user/anaconda3/envs/transcription/bin/python",
+  "python.analysis.extraPaths": [
+    "/home/user/anaconda3/envs/transcription/lib/python3.10/site-packages"
+  ],
+  "python.analysis.indexing": true,
+  "python.analysis.autoSearchPaths": true,
+  "python.analysis.useLibraryCodeForTypes": true,
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda",
+  "python-envs.pythonProjects": []
+}
